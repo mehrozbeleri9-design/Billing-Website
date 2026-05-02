@@ -1,0 +1,86 @@
+# 🏭 Steel Shop Billing & Inventory Management System
+
+A **production-ready**, **enterprise-grade** web application for steel/metal shops that handles heavy data loads with zero glitches. Features intelligent OCR text scanner for reading material codes from documents, real-time inventory tracking with low-stock alerts, automated GST tax calculation (CGST+SGST), and comprehensive billing system with unique bill numbers.
+
+## ✨ Key Features
+
+### 📊 Billing System
+- Generate invoices with unique bill numbers (BILL-YYYYMMDD-XXXX)
+- Auto-calculate CGST (9%) & SGST (9%) - Configurable rates
+- Print professional invoices with amount in words
+- Search and view historical bills
+- Customer database with purchase history
+
+### 📦 Inventory Management
+- Complete CRUD operations for steel materials (rods, sheets, pipes, angles, channels, beams, fittings)
+- Real-time stock tracking with automatic deduction during billing
+- Low-stock threshold alerts
+- Stock addition history with supplier tracking
+- Bulk import via CSV upload
+
+### 🔍 Intelligent Text Scanner
+- OCR-powered scanner to read material codes from physical documents
+- Camera capture or image upload support
+- Auto-populate billing forms from scanned text
+- Manual correction option before submission
+
+### 📈 Performance Optimizations
+- Database indexing for lightning-fast queries on 100,000+ records
+- Connection pooling for concurrent users
+- Query caching with Redis support
+- Pagination for large datasets
+- Lazy loading for optimized memory usage
+
+## 🛠️ Technology Stack
+
+| Layer | Technology |
+|-------|------------|
+| **Backend** | Python 3.11+ with Flask 2.3 |
+| **Database** | PostgreSQL / SQLite (configurable) |
+| **ORM** | SQLAlchemy 2.0 with connection pooling |
+| **Caching** | Redis (optional) / Flask-Caching |
+| **OCR Engine** | Tesseract 5.0 + OpenCV |
+| **Frontend** | HTML5, CSS3, Vanilla JS (no framework bloat) |
+| **PDF Generation** | ReportLab |
+| **CSV Processing** | Pandas |
+| **Security** | CSRF protection, SQL injection prevention, input sanitization |
+
+## 🎯 Target Audience
+
+- **Steel/Metal Shop Owners** - Complete billing and inventory solution
+- **Hardware Stores** - Adaptable for any retail inventory
+- **Small to Medium Businesses** - Scalable from 100 to 100,000+ products
+- **Wholesale Distributors** - Bulk stock management with supplier tracking
+
+## 🔥 Unique Features That Set This Apart
+
+1. **Zero-Glitch Architecture** - Optimized for heavy data with proper error boundaries and transaction rollbacks
+2. **Intelligent OCR Scanner** - No manual entry needed for material codes
+3. **Real-time Stock Validation** - Prevents billing of out-of-stock items
+4. **GST-Compliant** - Built-in CGST/SGST calculation for Indian tax system
+5. **Offline Capable** - Works without internet after initial load (PWA ready)
+6. **Bulk Operations** - Add/update 1000+ materials via CSV in seconds
+7. **Audit Trail** - Complete stock movement history with supplier references
+
+## 📸 Screenshots
+
+<details>
+<summary>Click to view screenshots</summary>
+
+| Interface | Description |
+|-----------|-------------|
+| Billing Dashboard | Main billing interface with real-time calculations |
+| Inventory Manager | Complete material database with search/filter |
+| Bill History | Search and view all past invoices |
+| Stock Alerts | Low stock warnings and reorder suggestions |
+| OCR Scanner | Camera integration for document scanning |
+
+</details>
+
+## 🚀 Quick Start
+
+### Prerequisites
+```bash
+Python 3.11+
+Tesseract OCR (for scanner feature)
+PostgreSQL 14+ (or SQLite for development)
